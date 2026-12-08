@@ -691,6 +691,88 @@ img {
   color: var(--muted);
 }
 
+.experience-featured {
+  padding: 30px 0;
+  border-top: 1px solid var(--line);
+}
+
+.experience-featured-header {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.experience-company {
+  color: var(--amber-soft);
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+.experience-role-meta {
+  margin-top: 8px;
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+}
+
+.experience-summary {
+  margin: 12px auto 0;
+  max-width: 62ch;
+}
+
+.experience-project-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 700px) {
+  .experience-project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.experience-project-card {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid rgba(124, 58, 237, 0.2);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #ffffff, #faf7ff);
+  box-shadow: 0 12px 32px rgba(67, 40, 100, 0.07);
+}
+
+.experience-project-card h4 {
+  margin: 0 0 10px;
+  color: var(--paper);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  line-height: 1.25;
+}
+
+.experience-project-card p {
+  color: var(--paper-dim);
+  font-size: 0.94rem;
+}
+
+.experience-project-card ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.experience-project-card li {
+  position: relative;
+  padding-left: 18px;
+  color: var(--paper-dim);
+  font-size: 0.9rem;
+}
+
+.experience-project-card li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--amber);
+}
+
 /* ---------- Projects ---------- */
 
 .projects-list {
