@@ -31,9 +31,8 @@ export default function Navbar() {
 
         <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
           <a
-            href="https://drive.google.com/file/d/1cYhwTmnwPtiGgMn4nCXFwNob7uJ6coAr/view?usp=drivesdk"
-            target="_blank"
-            rel="noreferrer"
+            href="/sandhiya-python.pdf"
+            download="Sandhiya_N_Resume.pdf"
             className="navbar-resume"
           >
             Resume

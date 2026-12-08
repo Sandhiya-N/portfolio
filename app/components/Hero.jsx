@@ -1,15 +1,27 @@
+import Image from "next/image";
+import ScrollType from "./ScrollType";
+
 export default function Hero() {
   return (
     <section className="hero" id="top">
       <div className="hero-grid">
         <div>
-          <span className="hero-eyebrow">Full-Stack &amp; Python Developer</span>
+          <span className="hero-eyebrow">
+            <ScrollType immediate>
+              Python Developer | Full Stack | AI/ML &amp; LLM Applications
+            </ScrollType>
+          </span>
           <h1>
-            Hi, I&apos;m Sandhiya N —<br />
-            <em>Python Developer focused on backend systems, APIs &amp; AI.</em>
+            <ScrollType immediate>Hi, I&apos;m Sandhiya N —</ScrollType>
+            <br />
+            <em className="hero-static-emphasis">
+              Building voice agents, REST APIs &amp; data-driven applications.
+            </em>
           </h1>
           <p className="hero-role">
-            Python · Django · FastAPI · React · Node.js
+            <ScrollType immediate>
+              Python · Django · FastAPI · NLP · Machine Learning
+            </ScrollType>
           </p>
           <div className="hero-actions">
             <a href="#projects" className="btn btn-primary">
@@ -32,14 +44,23 @@ export default function Hero() {
               LinkedIn
             </a>
             <a
-              href="https://drive.google.com/file/d/1cYhwTmnwPtiGgMn4nCXFwNob7uJ6coAr/view?usp=drivesdk"
-              target="_blank"
-              rel="noreferrer"
+              href="/sandhiya-python.pdf"
+              download="Sandhiya_N_Resume.pdf"
               className="btn btn-ghost"
             >
               Download Resume
             </a>
           </div>
+        </div>
+        <div className="hero-portrait-frame">
+          <Image
+            src="/sandhiya-portrait.png"
+            alt="Portrait of Sandhiya N"
+            width={1241}
+            height={1268}
+            priority
+            className="hero-portrait"
+          />
         </div>
       </div>
     </section>

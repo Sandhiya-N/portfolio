@@ -1,39 +1,36 @@
+import ScrollType from "./ScrollType";
+
 const projects = [
   {
-    
-    title: "PulseRoom",
-    image: "/projects/pulseroom.png",
+    title: "AI-CRM",
     description:
-      "A real-time collaboration / chat room application with live updates, built with a focus on responsive UI and a clean backend API.",
-    tags: ["React", "Node.js", "REST API", "WebSockets"],
-    code: "https://github.com/Sandhiya-N/pulseroom",
+      "A full-stack CRM with authentication, lead management, follow-up tracking, and dashboards.",
+    details: [
+      "Built 2 REST API modules with JSON responses and live dashboards for pipeline visibility.",
+      "Designed 5+ relational tables with Django ORM and implemented CRUD operations and session-based authentication.",
+      "Integrated AI-generated lead insights to prioritize high-value leads, reducing manual review effort by approximately 30%.",
+    ],
+    tags: ["Python", "Django", "MySQL", "REST APIs"],
   },
   {
-    
-    title: "AI-CRM — AI-Powered Healthcare CRM",
-    image: "/projects/skill-gap.png",
+    title: "Mira Health AI Prediction",
     description:
-      "An AI-powered healthcare CRM that uses LLMs and LangGraph to transform natural-language HCP interactions into structured CRM data, with a FastAPI backend and React frontend.",
-    tags: ["FastAPI", "React", "LangGraph", "LLM APIs", "Sentiment Analysis"],
-    code: "https://github.com/Sandhiya-N/ai-crm",
+      "A machine-learning web application that delivers health-risk predictions in under 2 seconds.",
+    details: [
+      "Compared 3 supervised classification algorithms using accuracy, precision, and recall.",
+      "Cleaned and preprocessed data, engineered 8+ features with Pandas, and validated with an 80/20 train-test split.",
+    ],
+    tags: ["Python", "Scikit-learn", "Pandas"],
   },
   {
-    
-    title: "AI Voice Agent",
-    image: "/projects/ai-voice-agent.png",
+    title: "Skill Gap Checker",
     description:
-      "An AI-powered voice agent that understands spoken queries and responds conversationally, built using FastAPI and LLM/AI APIs.",
-    tags: ["FastAPI", "Python", "AI / LLM APIs", "Speech-to-Text"],
-    code: "https://github.com/Sandhiya-N/ai-voice-agent",
-  },
-  {
-    
-    title: "Skill Gap Analyzer",
-    image: "/projects/skill-gap.png",
-    description:
-      "A data-driven web app that compares a user's skills against a target role and highlights the gaps, with recommendations to close them.",
-    tags: ["Python", "React", "Data Analysis", "REST API"],
-    code: "https://github.com/Sandhiya-N/skill-gap-analyzer",
+      "Analyzes resumes and job descriptions to identify and report role-specific skill gaps.",
+    details: [
+      "Analyzed 10+ resumes and job descriptions, extracting keywords across 50+ skills.",
+      "Ranked the top 10 missing skills for each job and generated a skill-gap report.",
+    ],
+    tags: ["Python", "Pandas", "Text Processing"],
   },
 ];
 
@@ -41,37 +38,39 @@ export default function Projects() {
   return (
     <section className="section" id="projects">
       <div className="section-inner">
-        <span className="mono-tag">Projects</span>
+        <span className="mono-tag">
+          <ScrollType>Projects</ScrollType>
+        </span>
         <h2 className="section-heading" style={{ marginTop: "10px" }}>
-          Things I&apos;ve built end to end.
+          <ScrollType>Things I&apos;ve built end to end.</ScrollType>
         </h2>
 
         <div className="projects-list">
           {projects.map((project) => (
             <div className="project-row" key={project.title}>
-              <div className="project-thumb">
-                <img src={project.image} alt={`${project.title} preview`} />
-              </div>
               <div>
-                <h3 className="project-title">{project.title}</h3>
-                <p className="project-desc">{project.description}</p>
+                <h3 className="project-title">
+                  <ScrollType>{project.title}</ScrollType>
+                </h3>
+                <p className="project-desc">
+                  <ScrollType>{project.description}</ScrollType>
+                </p>
                 {project.details && (
                   <ul className="project-details">
                     {project.details.map((detail) => (
-                      <li key={detail}>{detail}</li>
+                      <li key={detail}>
+                        <ScrollType>{detail}</ScrollType>
+                      </li>
                     ))}
                   </ul>
                 )}
                 <ul className="project-tags">
                   {project.tags.map((tag) => (
-                    <li key={tag}>{tag}</li>
+                    <li key={tag}>
+                      <ScrollType>{tag}</ScrollType>
+                    </li>
                   ))}
                 </ul>
-                <div className="project-links">
-                  <a href={project.code} target="_blank" rel="noreferrer">
-                    Source code
-                  </a>
-                </div>
               </div>
             </div>
           ))}

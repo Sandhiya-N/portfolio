@@ -1,19 +1,31 @@
+import ScrollType from "./ScrollType";
+
 export default function About() {
   return (
     <section className="section" id="about">
       <div className="section-inner">
-        <span className="mono-tag">About</span>
+        <span className="mono-tag">
+          <ScrollType>About</ScrollType>
+        </span>
         <h2 className="section-heading" style={{ marginTop: "10px" }}>
-          Hi, I&apos;m Sandhiya N.
+          <ScrollType>Hi, I&apos;m Sandhiya N.</ScrollType>
         </h2>
 
         <div className="about-grid">
           <div className="about-body">
             <p>
-              I&apos;m a <strong>Electronics and Communication / ECE graduate</strong> and
-              Python Developer with hands-on internship experience building{" "}
-              <strong>backend applications, REST APIs, AI-powered voice
-              agents, and data-driven applications</strong>.
+              <ScrollType>
+                I&apos;m a <strong>Full Stack Python Developer</strong> with hands-on
+                experience building <strong>LLM-powered voice agents, REST APIs,
+                and database-driven Django applications</strong>. My work spans
+                Django, FastAPI, NLP, machine learning, and modern frontend
+                development, backed by MySQL and MongoDB.
+              </ScrollType>
+            </p>
+            <p>
+              <ScrollType>
+                I&apos;m also an AWS Certified Cloud Practitioner.
+              </ScrollType>
             </p>
            
             
@@ -21,20 +33,36 @@ export default function About() {
 
           <dl className="about-facts">
             <div className="about-fact">
-              <dt>Background</dt>
-              <dd>B.E. ECE</dd>
+              <dt>
+                <ScrollType>Background</ScrollType>
+              </dt>
+              <dd>
+                <ScrollType>Mailam Engineering College · 2020–2024 · CGPA 8.47/10</ScrollType>
+              </dd>
             </div>
             <div className="about-fact">
-              <dt>Experience</dt>
-              <dd>5-month Python Developer Internship</dd>
+              <dt>
+                <ScrollType>Experience</ScrollType>
+              </dt>
+              <dd>
+                <ScrollType>Python Developer Intern · Feb–Jun 2026</ScrollType>
+              </dd>
             </div>
             <div className="about-fact">
-              <dt>Focus areas</dt>
-              <dd>Backend systems, REST APIs, AI-powered apps</dd>
+              <dt>
+                <ScrollType>Focus areas</ScrollType>
+              </dt>
+              <dd>
+                <ScrollType>LLM applications, NLP, APIs, ML</ScrollType>
+              </dd>
             </div>
             <div className="about-fact">
-              <dt>Core stack</dt>
-              <dd>Python, Django, FastAPI, React, Node.js</dd>
+              <dt>
+                <ScrollType>Core stack</ScrollType>
+              </dt>
+              <dd>
+                <ScrollType>Python, Django, FastAPI, MySQL, MongoDB</ScrollType>
+              </dd>
             </div>
           </dl>
         </div>

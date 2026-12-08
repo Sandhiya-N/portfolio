@@ -1,3 +1,5 @@
+import ScrollType from "./ScrollType";
+
 const certifications = [
   {
     name: "Software Engineer Intern",
@@ -14,16 +16,16 @@ const certifications = [
 
   },
   {
-    name: "Basics of Python",
-    issuer: "infosys Springboard",
+    name: "Python",
+    issuer: "Infosys Springboard",
     year: "2025",
     link: "https://drive.google.com/file/d/1XsKVDPEpcnxGGEESMo2a_tdkqD9M2anZ/view?usp=drivesdk",
 
   },
   {
-    name: "AWS Cloud Practitioner",
+    name: "AWS Certified Cloud Practitioner",
     issuer: "Amazon Web Services",
-    year: "2023",
+    year: "2024",
     link: "https://drive.google.com/file/d/1yOMAB9nHLwPz3t7k-lbqBhMGX70unvRm/view?usp=drivesdk",
 
   },
@@ -34,20 +36,20 @@ export default function Certifications() {
   return (
     <section className="section" id="certifications">
       <div className="section-inner">
-        <span className="mono-tag">Certifications</span>
+        <span className="mono-tag"><ScrollType>Certifications</ScrollType></span>
         <h2 className="section-heading" style={{ marginTop: "10px" }}>
-          Continued learning, on record.
+          <ScrollType>Continued learning, on record.</ScrollType>
         </h2>
 
         <div className="cert-list">
           {certifications.map((cert) => (
             <div className="cert-item" key={cert.name}>
               <div>
-                <span className="cert-name">{cert.name}</span>
-                <span className="cert-issuer">{cert.issuer}</span>
+                <span className="cert-name"><ScrollType>{cert.name}</ScrollType></span>
+                <span className="cert-issuer"><ScrollType>{cert.issuer}</ScrollType></span>
               </div>
               <div className="cert-meta">
-                <span className="cert-year">{cert.year}</span>
+                <span className="cert-year"><ScrollType>{cert.year}</ScrollType></span>
                 <a
                   className="cert-link"
                   href={cert.link}
